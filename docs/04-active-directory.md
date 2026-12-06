@@ -18,6 +18,7 @@ DC01 als Domänencontroller für die neue Domäne lab.local einrichten.
 - whoami: lab\administrator
 - Get-ADDomain | Select-Object DNSRoot,NetBIOSName,DomainMode,PDCEmulator
 - Ergebnis: DNSRoot lab.local, NetBIOSName LAB, DomainMode Windows2016Domain, PDCEmulator DC01.lab.local
+- ![Get-ADDomain Ergebnis](../04-get-addomain.png)
 
 ## Probleme und Lösungen
 - Maus in der VM reagierte nicht: VM komplett heruntergefahren und neu gestartet (Pointing Device war bereits USB Tablet), danach funktionierte die Maus.
