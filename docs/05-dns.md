@@ -45,7 +45,7 @@ Zum Test wurde der Eintrag `test01.lab.local` → `192.168.10.50` erstellt, inkl
 
 Test der Namensauflösung in beide Richtungen (Forward und Reverse):
 
-![nslookup-Test für test01.lab.local und 192.168.10.50](images/05-dns-nslookup.jpg)
+![nslookup-Test für test01.lab.local und 192.168.10.50](../05-dns-nslookup.jpg)
 
 ## Gelerntes
 - DNS übersetzt zwischen Namen und IP-Adressen. Active Directory funktioniert ohne DNS nicht.
