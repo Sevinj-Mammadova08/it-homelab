@@ -45,6 +45,8 @@ DC01 wurde gestartet, weil dort der DHCP-Server läuft. Auf CLIENT01 in PowerShe
 
 Die Adresse liegt im DHCP-Bereich 192.168.10.100-200 aus Tag 6.
 
+![ipconfig auf CLIENT01](../07-client-ipconfig.png)
+
 ### 4. DNS- und Ping-Test
 
 - nslookup dc01.lab.local: Server DC01.lab.local, Address 192.168.10.10
@@ -61,6 +63,8 @@ Problem: nslookup lieferte für dc01.lab.local neben 192.168.10.10 auch 10.0.3.1
 Prüfung auf DC01 (PowerShell als Administrator):
 
 Get-DnsServerResourceRecord -ZoneName lab.local -Name dc01 -RRType A
+
+![A-Records von dc01 vor der Korrektur](../07-dc01-dnsrecords.png)
 
 Es gab zwei A-Records (192.168.10.10 und 10.0.3.15). Der Eintrag mit 10.0.3.15 wurde gelöscht:
 
