@@ -15,6 +15,19 @@ Ich baue in VirtualBox ein kleines Firmennetzwerk nach und dokumentiere jeden Sc
 - Windows Server 2022 Evaluation
 
 ## Fortschritt
-- [x] Tag 1: Vorbereitung
-- [ ] Tag 2: Netzwerkplan und Server-VM
-- [ ] Tag 3 bis 15: siehe Ordner docs
+
+- [x] [Tag 1: Vorbereitung](docs/01-vorbereitung.md)
+- [x] [Tag 2: Netzwerkplan und Server-VM](docs/02-netzwerkplan-und-vm.md)
+- [x] [Tag 3: Windows Server 2022 installieren](docs/03-windows-server-installation.md)
+- [x] [Tag 4: Active Directory](docs/04-active-directory.md)
+- [x] [Tag 5: DNS](docs/05-dns.md)
+- [x] [Tag 6: DHCP](docs/06-dhcp.md)
+- [x] [Tag 7: Windows-Client](docs/07-windows-client.md)
+- [x] [Tag 8: Domänenbeitritt](docs/08-domaenenbeitritt.md)
+- [ ] Tag 9: OUs, Benutzer und Gruppen
+- [ ] Tag 10: Gruppenrichtlinien (GPO)
+- [ ] Tag 11: Ubuntu Server
+- [ ] Tag 12: SSH und DNS-Tests
+- [ ] Tag 13: Dateifreigabe
+- [ ] Tag 14: Snapshots, Tests und Fehlersuche
+- [ ] Tag 15: Abschluss und Zusammenfassung
