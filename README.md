@@ -5,6 +5,8 @@ Virtuelles Heimlabor zum Üben für die Ausbildung zur Fachinformatikerin für S
 ## Ziel
 Ich baue in VirtualBox ein kleines Firmennetzwerk nach und dokumentiere jeden Schritt.
 
+Hinweis: Ich nutze KI-Tools als Lernhilfe und zum Formulieren der Dokumentation. Die Schritte führe ich selbst in meinen virtuellen Maschinen aus, die Screenshots stammen von meinem Rechner.
+
 ## Geplante Komponenten
 - Windows Server 2022 (Active Directory, DNS, DHCP)
 - Windows 11 Client
