@@ -8,7 +8,7 @@ In der Domäne lab.local wird eine einfache Organisationsstruktur angelegt: eine
 
 Ausgangszustand: In der Domäne lab.local sind nur die Standardeinträge vorhanden.
 
-![Ausgangszustand in ADUC](../09-aduc-vorher.png)
+![Ausgangszustand in ADUC](09-aduc-benutzer.png.)
 
 Die OU Lab-Firma enthält die Unter-OUs Benutzer, Gruppen und Computer.
 
