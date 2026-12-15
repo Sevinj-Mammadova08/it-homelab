@@ -8,7 +8,7 @@ In der Domäne lab.local wird eine einfache Organisationsstruktur angelegt: eine
 
 Ausgangszustand: In der Domäne lab.local sind nur die Standardeinträge vorhanden.
 
-![Ausgangszustand in ADUC](09-aduc-benutzer.png.)
+![Ausgangszustand in ADUC](../09-aduc-vorher.png)
 
 Die OU Lab-Firma enthält die Unter-OUs Benutzer, Gruppen und Computer.
 
@@ -37,7 +37,7 @@ New-ADUser -Name lschmidt -Path $o -AccountPassword $p -Enabled $true
 
 Die Konten sind aktiviert und erscheinen in der OU Benutzer:
 
-![Benutzer in der OU Benutzer](09-aduc-benutzer_png_.png)
+![Benutzer in der OU Benutzer](09-aduc-benutzer.png)
 
 ## 3. Gruppen
 
