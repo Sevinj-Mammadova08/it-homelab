@@ -26,7 +26,7 @@ Hinweis: Ich nutze KI-Tools als Lernhilfe und zum Formulieren der Dokumentation.
 - [x] [Tag 6: DHCP](docs/06-dhcp.md)
 - [x] [Tag 7: Windows-Client](docs/07-windows-client.md)
 - [x] [Tag 8: Domänenbeitritt](docs/08-domaenenbeitritt.md)
-- [ ] Tag 9: OUs, Benutzer und Gruppen
+- [x] [Tag 9: OUs, Benutzer und Gruppen](docs/09-ous-benutzer-gruppen.md)
 - [ ] Tag 10: Gruppenrichtlinien (GPO)
 - [ ] Tag 11: Ubuntu Server
 - [ ] Tag 12: SSH und DNS-Tests
