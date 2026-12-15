@@ -37,7 +37,7 @@ New-ADUser -Name lschmidt -Path $o -AccountPassword $p -Enabled $true
 
 Die Konten sind aktiviert und erscheinen in der OU Benutzer:
 
-![Benutzer in der OU Benutzer](09-aduc-benutzer.png.png)
+![Benutzer in der OU Benutzer](../09-aduc-benutzer.png.png)
 
 ## 3. Gruppen
 
