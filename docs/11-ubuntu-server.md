@@ -21,7 +21,7 @@ In VirtualBox habe ich die VM UBUNTU01 mit diesen Einstellungen angelegt:
 
 Die automatische Installation von VirtualBox (Unattended Installation) habe ich ausgeschaltet, damit ich die Installation selbst durchführen kann.
 
-![VM UBUNTU01 in VirtualBox](../11-ubuntu-vm.png)
+![VM UBUNTU01 in VirtualBox](../11-ubuntu-vm.png.png)
 
 ## 4. Installation
 
