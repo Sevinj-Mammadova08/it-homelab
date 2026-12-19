@@ -27,7 +27,7 @@ Hinweis: Ich nutze KI-Tools als Lernhilfe und zum Formulieren der Dokumentation.
 - [x] [Tag 7: Windows-Client](docs/07-windows-client.md)
 - [x] [Tag 8: Domänenbeitritt](docs/08-domaenenbeitritt.md)
 - [x] [Tag 9: OUs, Benutzer und Gruppen](docs/09-ous-benutzer-gruppen.md)
-- [x] [Tag 10: Gruppenrichtlinien (GPO)(docs/10-gpo.md)]
+- [x] [Tag 10: Gruppenrichtlinien (GPO)](docs/10-gpo.md)
 - [ ] Tag 11: Ubuntu Server
 - [ ] Tag 12: SSH und DNS-Tests
 - [ ] Tag 13: Dateifreigabe
