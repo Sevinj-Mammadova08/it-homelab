@@ -29,7 +29,7 @@ Hinweis: Ich nutze KI-Tools als Lernhilfe und zum Formulieren der Dokumentation.
 - [x] [Tag 9: OUs, Benutzer und Gruppen](docs/09-ous-benutzer-gruppen.md)
 - [x] [Tag 10: Gruppenrichtlinien (GPO)](docs/10-gpo.md)
 - [x] [Tag 11: Ubuntu Server](docs/11-ubuntu-server.md) 
-- [ ] Tag 12: SSH und DNS-Tests
+- [x] [Tag 12: SSH und DNS-Tests](docs/12-ssh-dns-tests.md) 
 - [ ] Tag 13: Dateifreigabe
 - [ ] Tag 14: Snapshots, Tests und Fehlersuche
 - [ ] Tag 15: Abschluss und Zusammenfassung
