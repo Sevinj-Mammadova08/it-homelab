@@ -6,7 +6,7 @@ Fernzugriff per SSH von CLIENT01 auf UBUNTU01 testen und die Namensauflösung vo
 ## 1. SSH-Dienst prüfen
 `ssh.service` war inaktiv, `ssh.socket` war aktiv und lauschte auf Port 22. Der Dienst wird erst bei einer Verbindung gestartet.
 
-![SSH-Status](../12-ubuntu-ssh-status.png)
+![SSH-Status](../12-ubuntu-ssh-status.png.png) 
 ![SSH-Socket](../12-ubuntu-ssh-socket.png)
 
 ## 2. SSH-Verbindung von CLIENT01
