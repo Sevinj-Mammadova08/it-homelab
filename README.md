@@ -30,6 +30,6 @@ Hinweis: Ich nutze KI-Tools als Lernhilfe und zum Formulieren der Dokumentation.
 - [x] [Tag 10: Gruppenrichtlinien (GPO)](docs/10-gpo.md)
 - [x] [Tag 11: Ubuntu Server](docs/11-ubuntu-server.md) 
 - [x] [Tag 12: SSH und DNS-Tests](docs/12-ssh-dns-tests.md) 
-- [ ] Tag 13: Dateifreigabe
-- [ ] Tag 14: Snapshots, Tests und Fehlersuche
+- [x] [Tag 13: Dateifreigabe](docs/13-dateifreigabe.md)
+- [x] [Tag 14: Snapshots, Tests und Fehlersuche](docs/14-snapshots-tests.md)
 - [ ] Tag 15: Abschluss und Zusammenfassung
