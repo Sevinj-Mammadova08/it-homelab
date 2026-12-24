@@ -3,7 +3,7 @@
 ## Snapshots
 Vor den Tests habe ich alle drei VMs (DC01, CLIENT01, UBUNTU01) heruntergefahren und jeweils den Snapshot "Tag14-vor-Tests" erstellt.
 
-![Snapshots](../14-snapshots.png)
+![Snapshots](../14-snapshots.png.png) 
 
 ## Test 1: Dienste auf DC01
 Befehl: Get-Service NTDS,DNS,DHCPServer
