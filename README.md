@@ -3,18 +3,23 @@
 Virtuelles Heimlabor zum Üben für die Ausbildung zur Fachinformatikerin für Systemintegration.
 
 ## Ziel
-Ich baue in VirtualBox ein kleines Firmennetzwerk nach und dokumentiere jeden Schritt.
+
+Ich habe in VirtualBox ein kleines Firmennetzwerk nachgebaut und jeden Schritt dokumentiert.
 
 Hinweis: Ich nutze KI-Tools als Lernhilfe und zum Formulieren der Dokumentation. Die Schritte führe ich selbst in meinen virtuellen Maschinen aus, die Screenshots stammen von meinem Rechner.
 
-## Geplante Komponenten
-- Windows Server 2022 (Active Directory, DNS, DHCP)
-- Windows 11 Client
-- Ubuntu Server
+## Komponenten
+
+- DC01: Windows Server 2022 (Active Directory, DNS, DHCP, Dateifreigabe)
+- CLIENT01: Windows 11, Mitglied der Domäne lab.local
+- UBUNTU01: Ubuntu Server mit SSH
 
 ## Werkzeuge
+
 - VirtualBox 7.2.22
 - Windows Server 2022 Evaluation
+- Windows 11 Enterprise Evaluation
+- Ubuntu Server 26.04.1 LTS
 
 ## Fortschritt
 
@@ -32,4 +37,4 @@ Hinweis: Ich nutze KI-Tools als Lernhilfe und zum Formulieren der Dokumentation.
 - [x] [Tag 12: SSH und DNS-Tests](docs/12-ssh-dns-tests.md) 
 - [x] [Tag 13: Dateifreigabe](docs/13-dateifreigabe.md)
 - [x] [Tag 14: Snapshots, Tests und Fehlersuche](docs/14-snapshots-tests.md)
-- [ ] Tag 15: Abschluss und Zusammenfassung
+- [x] [Tag 15: Abschluss und Zusammenfassung](docs/15-zusammenfassung.md)
